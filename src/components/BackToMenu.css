@@ -1,0 +1,115 @@
+/* Estilos para el botón Volver al Menú */
+.back-to-menu-btn {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+  border: 2px solid rgba(255, 255, 255, 0.2) !important;
+  padding: 12px !important;
+  border-radius: 15px !important;
+  cursor: pointer !important;
+  font-size: 0.85rem !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+  backdrop-filter: blur(10px) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  /* align-items: center !important; */
+  gap: 8px !important;
+  position: fixed !important;
+  top: 20px !important;
+  left: 20px !important;
+  z-index: 1001 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+  min-width: 120px !important;
+  max-width: 120px !important;
+  text-decoration: none !important;
+}
+
+/* En desktop, posicionar debajo del UserBadge */
+@media (min-width: 1024px) {
+  .back-to-menu-btn {
+    top: 325px !important;
+    right: 20px !important;
+    left: unset !important;
+    width: 140px !important;
+  }
+}
+
+/* Estilos para la flecha */
+.back-to-menu-btn svg {
+  font-size: 1.2rem !important;
+}
+
+/* Estilos para el texto */
+.back-to-menu-btn span {
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+}
+
+.back-to-menu-btn:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+.back-to-menu-btn:active {
+  transform: translateY(0) !important;
+}
+
+/* Responsive móvil */
+@media (max-width: 480px) {
+  .back-to-menu-btn {
+    top: 25px !important;
+    left: 10px !important;
+    padding: 8px !important;
+    gap: 4px !important;
+    min-width: 55px !important;
+  }
+
+  .back-to-menu-btn svg {
+    font-size: 0.9rem !important;
+  }
+
+  .back-to-menu-btn span {
+    font-size: 0.65rem !important;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 1023px) {
+  .back-to-menu-btn {
+    top: 30px !important;
+    left: 15px !important;
+    padding: 10px !important;
+    font-size: 0.8rem !important;
+    min-width: 60px !important;
+  }
+
+  .back-to-menu-btn svg {
+    font-size: 1rem !important;
+  }
+
+  .back-to-menu-btn span {
+    font-size: 0.7rem !important;
+  }
+}
+
+/* Variante para posición relativa cuando sea necesario */
+.back-to-menu-btn.relative {
+  position: relative;
+  top: auto;
+  left: auto;
+  margin-bottom: 20px;
+}
+
+/* Variante para páginas de admin */
+.back-to-menu-btn.admin-style {
+  background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+  border: none;
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.back-to-menu-btn.admin-style:hover {
+  background: linear-gradient(135deg, #5dade2 0%, #3498db 100%);
+  box-shadow: 0 6px 20px rgba(52, 152, 219, 0.4);
+}
